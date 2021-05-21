@@ -16,6 +16,7 @@ rightward movements, while using the same accelerometer sensor to control the th
 ### ## Some Applications of Gesture Controlled Bot is:
 1. The applications are huge, they can be used by physically challenged people to navigate their robot around space.
 1. Wireless controlled robots are very useful in many applications like remote surveillance, military etc.
+1.In This Pandemic Situation,The Gesture Controlled Bot can also be used in Hospitals to Carry Food,Medicines to Reach Patients Contactlessly.
 
 
 Referred Video Links are Mentioned in the Table given below:-
