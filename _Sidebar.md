@@ -6,3 +6,4 @@
 |4|Problem Definition|
 |5|Establishing Functions|
 |6|Function Tree|
+|7|Morphological Chart|
