@@ -54,8 +54,15 @@ The following images show the simple block diagram of Hand Gesture Controlled Ro
 1. In This Pandemic Situation,The Gesture Controlled Bot can also be used in Hospitals to Carry Food,Medicines to Reach Patients Contactlessly.
 1. Hand gesture controlled industrial grade robotic arms can be developed.
 
-## Gesture Controlled Bot in Hospitals:
-The Bot can be operated  by  gesture of hands, helping medical personnel avoid unnecessary vulnerability. The prototype has been tested to carry a load of 1.5-2 kg around wards, delivering essentials which can be modified as per requirements.Many Doctors and nurses around the world getting infected despite protective gear. Reducing human contact inside Covid-19 ward can help corona warriors to stay safe from getting infected and avoid cross contamination within the ward.”
+## Objective of the Project
+### Gesture Controlled Bot in Hospitals:
+The Bot can be operated  by  gesture of hands, helping medical personnel avoid unnecessary vulnerability. The prototype has been tested to carry a load of 1.5-2 kg around wards, delivering essentials which can be modified as per requirements.Many Doctors and nurses around the world getting infected despite protective gears. Reducing human contact inside Covid-19 ward can help corona warriors to stay safe from getting infected and avoid cross contamination within the ward.”
+
+## Constraints of the Project
+* The Robot Can only Deliever the Medicine,Food Supplies to the Patients in the word without Human Contact,But it doesn,t Connect Emotionally with the Patients to Understand their Pain & Gains.
+* It will Carry only Limited Amount of Weight at a Time.
+* It will Traverse only in Horizontal Direction,Neither it Climb Up Nor Climb down the Steps.
+* It will Have a Certain set of Range , Upto which only it works on Gestures.Once it Cross the range,It Doesn't Recieve any Gesture Signals.
 
 
 Referred Video Links are Mentioned in the Table given below:-
