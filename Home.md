@@ -5,7 +5,7 @@
 |Sl.No|            Name              |           USN          |
 |-----|------------------------------|------------------------|
 |  1  |  Srishti.S.Abbigeri          |  01fe20bcs137          |
-|  2  |  Yaseen.Alagur               |  01fe20bec198          |
-|  3  |  Nikhil Dhupadal             |  01fe20bcs213          |
-|  4  |  Shruti.N.Bagodi             |  01fe20bcs139          |
-|  5  |   Anoop.S.Patil              |  01fe20bcs138          |
+|  2  |  Anoop.S.Patil               |  01fe20bcs138          |
+|  3  |  Shruti.N.Bagodi             |  01fe20bcs139          |
+|  4  |  Nikhil Dhupadal             |  01fe20bcs213          |
+|  5  |   Yaseen.Alagur              |  01fe20bec198          |
