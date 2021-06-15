@@ -7,3 +7,5 @@
 |5|Establishing Functions|
 |6|Function Tree|
 |7|Morphological Chart|
+|8|Concept Selection|
+|9|Product architecture|
