@@ -1,1 +1,0 @@
-This project aims to build a hand gesture controlled robot that can be used in hospitals to Deliever the Essentials to Covid Patients in Covid Isolation Wards where contact-less delivery is necessary .Which will helps the  medical personnel to avoid unnecessary vulnerability. 
