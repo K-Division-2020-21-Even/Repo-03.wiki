@@ -7,6 +7,6 @@
 |5|Establishing Functions|
 |6|Function Tree|
 |7|Morphological Chart|
-|8|ALL Designs|
+|8|All Designs|
 |9|Concept Selection|
 |10|Product architecture|
