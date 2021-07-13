@@ -12,3 +12,4 @@
 |10|Product architecture|
 |11|Modeling - Sub systems deliverables|
 |12|Modeling - System Integration|
+|13|Motor Sizing and Battery sizing|
