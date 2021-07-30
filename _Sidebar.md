@@ -10,3 +10,4 @@
 |4c|Flowcharts of the Subsystems & System|
 |4d|Bill of Materials of the Subsystems & System|
 |4e|Motor Sizing and Battery sizing|
+|4f|Zip File of 3d Models|
