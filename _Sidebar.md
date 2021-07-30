@@ -1,15 +1,12 @@
 |Sl.No|INDEX|
 |-----|-----|
-|1|Home|
-|2|Need Statement|
-|3|Pertinent Gathering Information|
-|4|Problem Definition|
-|5|Establishing Functions|
-|6|Function Tree|
-|7|Morphological Chart|
-|8|All Designs|
-|9|Concept Selection|
-|10|Product architecture|
-|11|Modeling - Sub systems deliverables|
-|12|Modeling - System Integration|
-|13|Motor Sizing and Battery sizing|
+||Home|
+|0|Gathering Pertinent Information|
+|1|Problem Definition|
+|2|Concept Generation & Product Architecture|
+|3|Concept Evaluation & Selected Concept|
+|4a|3D Model Images of the Subsystems & System|
+|4b|Circuit Diagrams of Subsystems & System|
+|4c|Flowcharts of the Subsystems & System|
+|4d|Bill of Materials of the Subsystems & System|
+|4e|Motor Sizing and Battery sizing|
